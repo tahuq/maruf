@@ -1,0 +1,10 @@
+{
+  // build settings
+  "compilerOptions": {
+    "target": "ES2022",
+    "strict": true,
+    "strictNullChecks": false,
+    "noImplicitAny": false,
+    "skipLibCheck": true
+  }
+}
